@@ -1,0 +1,6 @@
+{
+  "name": "QuickTopUp",
+  "description": "A highly polished, interactive mobile top-up and wallet application featuring pulsa, e-wallet, pln booster, mobile gaming, bank transfers, history list, and receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
